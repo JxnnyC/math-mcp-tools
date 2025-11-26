@@ -63,6 +63,9 @@ async def factorial_digits(n: int) -> int:
 # --------------------------------
 # Start MCP server if run directly
 # --------------------------------
-if __name__ == "__main__":
-    # Start the MCP server so the MCP tools can be called by watsonx Orchestrate or any LLM.
+def main():
+    """Entry point for the MCP server"""
     mcp.run()
+
+if __name__ == "__main__":
+    main()
