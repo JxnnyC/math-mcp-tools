@@ -1,4 +1,4 @@
-from setuptools import setup
+from setuptools import setup, find_packages
 
 setup(
     name="math-mcp-tools",
@@ -6,6 +6,6 @@ setup(
     description="MCP tools for Mathematical operations including calculating Factorial",
     py_modules=["main"],
     install_requires=[
-        "mcp[cli]>=1.9.4",
+        "mcp>=1.9.4",
     ],
 )

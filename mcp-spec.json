@@ -1,0 +1,8 @@
+{
+  "spec_version": "1.0.0",
+  "name": "math-mcp-tools",
+  "version": "1.0.0",
+  "description": "MCP tools for Mathematical operations including calculating Factorial",
+  "language": "python",
+  "package": "git+https://github.com/JxnnyC/math-mcp-tools.git"
+}
